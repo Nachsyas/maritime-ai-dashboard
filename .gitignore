@@ -1,0 +1,14 @@
+# Node & Next.js
+node_modules/
+.next/
+
+# Python & Environment
+__pycache__/
+venv/
+env/
+.env
+
+# Data & AI Models (File Besar)
+*.csv
+*.h5
+*.pkl
